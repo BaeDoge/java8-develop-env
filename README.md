@@ -6,7 +6,7 @@ A CMD-only setup kit for preparing a Java 8 JDK and Gradle 7.0.2 on an external 
 
 The scripts use Windows Command Prompt batch files. PowerShell, Node.js, and npm are not required.
 
-## Why this kit exists
+## Purpose
 
 Some build environments have a Java Runtime Environment but do not have the JDK compiler (javac). This kit prepares a matching Java 8 JDK and Gradle distribution, verifies the downloaded JDK using the official SHA-256 value from Azul metadata, and registers user-level environment variables.
 
@@ -34,15 +34,15 @@ scripts/                    Windows CMD batch files
 ## Requirements
 
 - Windows 10 or later
-- Windows CMD
+- Windows Command Prompt (CMD)
 - Network access to the official JDK and Gradle distribution endpoints on the external preparation PC
-- The built-in Windows tools curl.exe, tar.exe, and certutil.exe
+- Windows built-in curl.exe, tar.exe, and certutil.exe
 
-Administrator privileges are not required for the user-level environment-variable setup.
+Administrator privileges are not required for user-level environment-variable registration.
 
 ## Prepare the toolchain on an external PC
 
-Open CMD and change to the kit directory:
+Open CMD and change to the directory where this kit was extracted:
 
 ~~~cmd
 cd /d <KIT_ROOT>
@@ -101,7 +101,7 @@ Use the organisation's approved transfer process. The prepared items are:
 
 Place the directories in the corresponding locations on the internal PC. Run scripts\03-register-environment.bat and add the two bin paths to the user's Path variable.
 
-## Project dependencies are separate from the toolchain
+## Application dependencies are separate from the toolchain
 
 The Gradle distribution provides the Gradle build tool. It does not include every plugin or Maven dependency required by an application project.
 
