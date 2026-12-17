@@ -8,6 +8,9 @@ Windows 명령 프롬프트의 배치 파일만 사용합니다. PowerShell, Nod
 
 ## 제작 목적
 
+![오프라인 Java 개발 환경 준비 흐름](docs/diagrams/offline-toolchain-workflow.svg)
+
+
 일부 빌드 환경에는 Java Runtime Environment만 설치되어 있고 Java 컴파일러인 javac가 없는 경우가 있습니다. 이 키트는 해당 환경에 필요한 Java 8 JDK와 Gradle 배포본을 준비하고, Azul 메타데이터에서 제공하는 공식 SHA-256 값으로 JDK 다운로드 파일을 검증한 뒤 사용자 환경변수를 등록합니다.
 
 Windows 아키텍처를 감지해 적합한 JDK를 선택합니다.
