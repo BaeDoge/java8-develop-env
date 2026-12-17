@@ -8,6 +8,9 @@ The scripts use Windows Command Prompt batch files. PowerShell, Node.js, and npm
 
 ## Purpose
 
+![Offline toolchain preparation workflow](docs/diagrams/offline-toolchain-workflow.svg)
+
+
 Some build environments have a Java Runtime Environment but do not have the JDK compiler (javac). This kit prepares a matching Java 8 JDK and Gradle distribution, verifies the downloaded JDK using the official SHA-256 value from Azul metadata, and registers user-level environment variables.
 
 The kit detects the Windows architecture and selects an appropriate JDK archive:
